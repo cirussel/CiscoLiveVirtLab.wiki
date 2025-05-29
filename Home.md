@@ -1,4 +1,4 @@
-# Welcome to the Cisco Live Virtual Infrastructure Automation Lab wiki!
+# Welcome to the Cisco Live Virtual Infrastructure Automation Lab (DEVRHL-1006) wiki!
 
 
 We are excited to see you in our Virtual infrastructure automation lab that uses Red Hat Ansible Automation Platform.  
